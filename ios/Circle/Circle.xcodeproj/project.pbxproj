@@ -1,0 +1,526 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0BEE2E749EE52E721171FA70 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7E2D111ACA76416C64C75F42 /* Assets.xcassets */; };
+		33604A09B53E7B5D4F565048 /* BookCoverView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52D4A97E105A4F8228343818 /* BookCoverView.swift */; };
+		4573525B19F510A0B9440FBC /* CircleWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = A283B490BDCA3F44C86B5785 /* CircleWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		5A4FFAABF5CC7ECD103354B5 /* BookClubWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8DF2A70628422E8A70735C3 /* BookClubWidget.swift */; };
+		745D7F46C0C10D78B6B3239F /* ClubListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B31DA83D224E01B284995AB1 /* ClubListView.swift */; };
+		8160689D9D5387CF80495ACA /* CircleStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F33969BF9DA0EF658B87EEEA /* CircleStore.swift */; };
+		AAAE86C87678FC00C4A3DC0E /* CircleModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56105F222D07D9B5A2F83BFF /* CircleModels.swift */; };
+		B2997DE98FBFBDD799D42BA8 /* ClubDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 45EC4FAC4F8D2EAAF4701884 /* ClubDetailView.swift */; };
+		B7975F901257E1D4E2FBDDA9 /* ProgressSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB743980044BAEECE44F4D11 /* ProgressSheet.swift */; };
+		B82B43EFC227B786AE99D8FB /* CircleModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56105F222D07D9B5A2F83BFF /* CircleModels.swift */; };
+		C10E46606F5869C867929CD7 /* CircleApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 727ACE4297055672474A347D /* CircleApp.swift */; };
+		CD1CEB940C5F9311C70D1888 /* CircleStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F33969BF9DA0EF658B87EEEA /* CircleStore.swift */; };
+		D4CF9559C2275382CD6639D8 /* CircleWidgetBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2A44F765E4DB0BA98551F72 /* CircleWidgetBundle.swift */; };
+		DA34FE0717FE0955CEF8273B /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D76ADA20CAC1087371AE979C /* RootView.swift */; };
+		E3004988661DA2C66E03CCD9 /* BookCoverView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52D4A97E105A4F8228343818 /* BookCoverView.swift */; };
+		E65AA8F9C7458AE0C477B481 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 59E985E32102753A95C34FA5 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		3BF904BFAEEB953C06D1EA13 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1F9D2D0F7CD40DF7D5B2A86E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E5398EE3009775DE7D238C34;
+			remoteInfo = CircleWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		62DF9911CE33577C257B3F4D /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				4573525B19F510A0B9440FBC /* CircleWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		0AC6D5857CF7B7F8EC160E29 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		0F7CE6465B6DDAF7C1A366D4 /* Circle.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Circle.entitlements; sourceTree = "<group>"; };
+		254F59947B2F656AAF115E65 /* CircleWidget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = CircleWidget.entitlements; sourceTree = "<group>"; };
+		45EC4FAC4F8D2EAAF4701884 /* ClubDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClubDetailView.swift; sourceTree = "<group>"; };
+		52D4A97E105A4F8228343818 /* BookCoverView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookCoverView.swift; sourceTree = "<group>"; };
+		56105F222D07D9B5A2F83BFF /* CircleModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CircleModels.swift; sourceTree = "<group>"; };
+		59E985E32102753A95C34FA5 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		727ACE4297055672474A347D /* CircleApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CircleApp.swift; sourceTree = "<group>"; };
+		7E2D111ACA76416C64C75F42 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A283B490BDCA3F44C86B5785 /* CircleWidget.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = CircleWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		A8DF2A70628422E8A70735C3 /* BookClubWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookClubWidget.swift; sourceTree = "<group>"; };
+		B31DA83D224E01B284995AB1 /* ClubListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClubListView.swift; sourceTree = "<group>"; };
+		D76ADA20CAC1087371AE979C /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		DB743980044BAEECE44F4D11 /* ProgressSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgressSheet.swift; sourceTree = "<group>"; };
+		E2A44F765E4DB0BA98551F72 /* CircleWidgetBundle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CircleWidgetBundle.swift; sourceTree = "<group>"; };
+		F33969BF9DA0EF658B87EEEA /* CircleStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CircleStore.swift; sourceTree = "<group>"; };
+		F81E180EE75005E931F4B19A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		F88DA4E8A57A156A62098EE5 /* Circle.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Circle.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		55D3B09BF5776518F2DADED1 /* CircleWidget */ = {
+			isa = PBXGroup;
+			children = (
+				59E985E32102753A95C34FA5 /* Assets.xcassets */,
+				A8DF2A70628422E8A70735C3 /* BookClubWidget.swift */,
+				254F59947B2F656AAF115E65 /* CircleWidget.entitlements */,
+				E2A44F765E4DB0BA98551F72 /* CircleWidgetBundle.swift */,
+				F81E180EE75005E931F4B19A /* Info.plist */,
+			);
+			path = CircleWidget;
+			sourceTree = "<group>";
+		};
+		83C5EF4E857C9AB14235276D /* Circle */ = {
+			isa = PBXGroup;
+			children = (
+				7E2D111ACA76416C64C75F42 /* Assets.xcassets */,
+				0F7CE6465B6DDAF7C1A366D4 /* Circle.entitlements */,
+				727ACE4297055672474A347D /* CircleApp.swift */,
+				45EC4FAC4F8D2EAAF4701884 /* ClubDetailView.swift */,
+				B31DA83D224E01B284995AB1 /* ClubListView.swift */,
+				0AC6D5857CF7B7F8EC160E29 /* Info.plist */,
+				DB743980044BAEECE44F4D11 /* ProgressSheet.swift */,
+				D76ADA20CAC1087371AE979C /* RootView.swift */,
+			);
+			path = Circle;
+			sourceTree = "<group>";
+		};
+		8B2DAE9F874D5818D92DD98E /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				52D4A97E105A4F8228343818 /* BookCoverView.swift */,
+				56105F222D07D9B5A2F83BFF /* CircleModels.swift */,
+				F33969BF9DA0EF658B87EEEA /* CircleStore.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		B4F9C77AEFC4FAFF10EB714C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F88DA4E8A57A156A62098EE5 /* Circle.app */,
+				A283B490BDCA3F44C86B5785 /* CircleWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		FC4FE960603B678C3FA9AB10 = {
+			isa = PBXGroup;
+			children = (
+				83C5EF4E857C9AB14235276D /* Circle */,
+				55D3B09BF5776518F2DADED1 /* CircleWidget */,
+				8B2DAE9F874D5818D92DD98E /* Shared */,
+				B4F9C77AEFC4FAFF10EB714C /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		413CC9E8D8C107BA5BA371C9 /* Circle */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 78592B27E438ECDC18D1CA8C /* Build configuration list for PBXNativeTarget "Circle" */;
+			buildPhases = (
+				19B7C76B84533CDDDAE5FF50 /* Sources */,
+				6BD8181D21D1CE82F2709963 /* Resources */,
+				62DF9911CE33577C257B3F4D /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				105E6F5EDE4BC0DBC28BABF9 /* PBXTargetDependency */,
+			);
+			name = Circle;
+			packageProductDependencies = (
+			);
+			productName = Circle;
+			productReference = F88DA4E8A57A156A62098EE5 /* Circle.app */;
+			productType = "com.apple.product-type.application";
+		};
+		E5398EE3009775DE7D238C34 /* CircleWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 89AC6E468A9545FCBB44DAA4 /* Build configuration list for PBXNativeTarget "CircleWidget" */;
+			buildPhases = (
+				416C871482784E10148CBDED /* Sources */,
+				B31E7D601C4075C91E85D5A3 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CircleWidget;
+			packageProductDependencies = (
+			);
+			productName = CircleWidget;
+			productReference = A283B490BDCA3F44C86B5785 /* CircleWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1F9D2D0F7CD40DF7D5B2A86E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					413CC9E8D8C107BA5BA371C9 = {
+						ProvisioningStyle = Automatic;
+					};
+					E5398EE3009775DE7D238C34 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 901803FD723E9D6F72FD2E09 /* Build configuration list for PBXProject "Circle" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = FC4FE960603B678C3FA9AB10;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = B4F9C77AEFC4FAFF10EB714C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				413CC9E8D8C107BA5BA371C9 /* Circle */,
+				E5398EE3009775DE7D238C34 /* CircleWidget */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		6BD8181D21D1CE82F2709963 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0BEE2E749EE52E721171FA70 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B31E7D601C4075C91E85D5A3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E65AA8F9C7458AE0C477B481 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		19B7C76B84533CDDDAE5FF50 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E3004988661DA2C66E03CCD9 /* BookCoverView.swift in Sources */,
+				C10E46606F5869C867929CD7 /* CircleApp.swift in Sources */,
+				B82B43EFC227B786AE99D8FB /* CircleModels.swift in Sources */,
+				CD1CEB940C5F9311C70D1888 /* CircleStore.swift in Sources */,
+				B2997DE98FBFBDD799D42BA8 /* ClubDetailView.swift in Sources */,
+				745D7F46C0C10D78B6B3239F /* ClubListView.swift in Sources */,
+				B7975F901257E1D4E2FBDDA9 /* ProgressSheet.swift in Sources */,
+				DA34FE0717FE0955CEF8273B /* RootView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		416C871482784E10148CBDED /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5A4FFAABF5CC7ECD103354B5 /* BookClubWidget.swift in Sources */,
+				33604A09B53E7B5D4F565048 /* BookCoverView.swift in Sources */,
+				AAAE86C87678FC00C4A3DC0E /* CircleModels.swift in Sources */,
+				8160689D9D5387CF80495ACA /* CircleStore.swift in Sources */,
+				D4CF9559C2275382CD6639D8 /* CircleWidgetBundle.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		105E6F5EDE4BC0DBC28BABF9 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E5398EE3009775DE7D238C34 /* CircleWidget */;
+			targetProxy = 3BF904BFAEEB953C06D1EA13 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		4F547A747A5B4EE524D23A90 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Circle/Circle.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Circle/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Circle;
+				INFOPLIST_KEY_CFBundleURLTypes = "[[\"CFBundleURLName\": \"app.circle.ios\", \"CFBundleURLSchemes\": [\"circle\"]]]";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.social-networking";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UIUserInterfaceStyle = Light;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.circle.ios;
+				PRODUCT_NAME = Circle;
+				SDKROOT = iphoneos;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		71CEC7F051BCA7D2C0562217 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = CircleWidget/CircleWidget.entitlements;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = CircleWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Circle;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.circle.ios.widget;
+				PRODUCT_NAME = CircleWidget;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		8F212B5D9719FB3222E0C744 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = CircleWidget/CircleWidget.entitlements;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = CircleWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Circle;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.circle.ios.widget;
+				PRODUCT_NAME = CircleWidget;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		91D5510DC5D743EF22FEB8AE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		95657FA18E7D0799E99740A1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Circle/Circle.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Circle/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Circle;
+				INFOPLIST_KEY_CFBundleURLTypes = "[[\"CFBundleURLName\": \"app.circle.ios\", \"CFBundleURLSchemes\": [\"circle\"]]]";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.social-networking";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UIUserInterfaceStyle = Light;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.circle.ios;
+				PRODUCT_NAME = Circle;
+				SDKROOT = iphoneos;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		D896D4ED0D91159AFA48CA68 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		78592B27E438ECDC18D1CA8C /* Build configuration list for PBXNativeTarget "Circle" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				95657FA18E7D0799E99740A1 /* Debug */,
+				4F547A747A5B4EE524D23A90 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		89AC6E468A9545FCBB44DAA4 /* Build configuration list for PBXNativeTarget "CircleWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				71CEC7F051BCA7D2C0562217 /* Debug */,
+				8F212B5D9719FB3222E0C744 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		901803FD723E9D6F72FD2E09 /* Build configuration list for PBXProject "Circle" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D896D4ED0D91159AFA48CA68 /* Debug */,
+				91D5510DC5D743EF22FEB8AE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 1F9D2D0F7CD40DF7D5B2A86E /* Project object */;
+}
